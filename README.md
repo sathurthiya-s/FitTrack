@@ -1,54 +1,48 @@
-\# FitTrack – Fitness Tracking System
+# FitTrack – Fitness Tracking System
 
+## About
 
+FitTrack is a web-based fitness tracking application developed using **FastAPI** and **React**. It helps users track and manage their fitness activities through a simple and user-friendly interface.
 
-\## About
+## Technologies Used
 
-FitTrack is a fitness tracking web application developed using FastAPI and React.
+- **Backend:** Python, FastAPI
+- **Frontend:** React
+- **Database:** SQLite
+- **API:** REST APIs
 
+## Key Features
 
+- Fitness activity tracking
+- User-friendly fitness dashboard
+- Backend API integration
+- Fitness data management
+- Google Fit integration
 
-\## Technologies Used
+## Project Structure
 
-\- Python
+- `backend/` – FastAPI backend application and API development
+- `frontend/` – React frontend application
 
-\- FastAPI
+## Installation
 
-\- React
+### Backend Setup
 
-\- REST APIs
+```bash
+cd backend
+pip install -r requirements.txt
+```
 
-\- Database integration
+Start the backend server using the project's configured entry point.
 
+### Frontend Setup
 
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-\## Project Structure
-
-\- `backend/` – Backend application and APIs
-
-\- `frontend/` – React frontend application
-
-
-
-\## Features
-
-\- Fitness activity tracking
-
-\- User-friendly interface
-
-\- Backend API integration
-
-\- Fitness data management
-
-
-
-\## Installation
-
-Project setup instructions will be added here.
-
-
-
-\## Author
+## Author
 
 Developed as a personal portfolio project.
-
