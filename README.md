@@ -19,6 +19,18 @@ FitTrack is a web-based fitness tracking application developed using **FastAPI**
 - Fitness data management
 - Google Fit integration
 
+## Project Screenshots
+
+Explore the FitTrack application interface:
+
+![FitTrack Screenshot 1](screenshots/Screenshot%202026-04-13%20175746.jpg)
+
+![FitTrack Screenshot 2](screenshots/Screenshot%202026-04-13%20175905.jpg)
+
+![FitTrack Screenshot 3](screenshots/Screenshot%202026-04-13%20175924.jpg)
+
+[View All Project Screenshots](screenshots/)
+
 ## Project Structure
 
 - `backend/` – FastAPI backend application and API development
